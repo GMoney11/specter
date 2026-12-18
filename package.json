@@ -1,0 +1,133 @@
+{
+  "name": "specter",
+  "version": "1.2.0",
+  "description": "A haunted text editor — free, fast, and a little spooky",
+  "license": "MIT",
+  "author": "GMoney11",
+  "homepage": "https://github.com/GMoney11/specter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GMoney11/specter.git"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "dependencies": {
+    "monaco-editor": "^0.50.0"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.specter.haunted-editor",
+    "productName": "Specter",
+    "asar": false,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "!node_modules/monaco-editor/esm/**",
+      "!node_modules/monaco-editor/dev/**",
+      "!node_modules/monaco-editor/min-maps/**",
+      "!node_modules/monaco-editor/monaco.d.ts",
+      "!node_modules/monaco-editor/CHANGELOG.md"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Specter"
+    },
+    "fileAssociations": [
+      {
+        "ext": "txt",
+        "name": "Text Document",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "html",
+        "name": "HTML File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "htm",
+        "name": "HTML File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "css",
+        "name": "CSS File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "js",
+        "name": "JavaScript File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "ts",
+        "name": "TypeScript File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "json",
+        "name": "JSON File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "md",
+        "name": "Markdown File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "xml",
+        "name": "XML File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "yaml",
+        "name": "YAML File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "yml",
+        "name": "YAML File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "py",
+        "name": "Python File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "log",
+        "name": "Log File",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "sh",
+        "name": "Shell Script",
+        "description": "Open with Specter"
+      },
+      {
+        "ext": "bat",
+        "name": "Batch File",
+        "description": "Open with Specter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- ambient ectoplasmic glow -->
+    <radialGradient id="glow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%"  stop-color="#ff9a20" stop-opacity="0.50"/>
+      <stop offset="55%" stop-color="#e87c00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e87c00" stop-opacity="0"/>
+    </radialGradient>
+    <!-- ghost body: pale spectral sheet -->
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff"/>
+      <stop offset="55%"  stop-color="#efeafd"/>
+      <stop offset="100%" stop-color="#c3b8ea"/>
+    </linearGradient>
+    <!-- soft under-shade for depth at the hem -->
+    <linearGradient id="hem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#8f7fd0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7a66c4" stop-opacity="0.45"/>
+    </linearGradient>
+    <!-- crescent cut -->
+    <mask id="crescent">
+      <rect x="0" y="0" width="512" height="512" fill="white"/>
+      <circle cx="400" cy="82" r="50" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- glow halo -->
+  <circle cx="256" cy="248" r="236" fill="url(#glow)"/>
+
+  <!-- crescent moon peeking from behind the ghost's shoulder -->
+  <circle cx="426" cy="100" r="56" fill="#e87c00" mask="url(#crescent)"/>
+
+  <!-- ghost body: dome + smooth wave hem -->
+  <path d="M256 60
+           C 158 60, 100 146, 100 254
+           L 100 424
+           C 113 406, 126 406, 139 424
+           C 152 442, 165 442, 178 424
+           C 191 406, 204 406, 217 424
+           C 230 442, 243 442, 256 424
+           C 269 406, 282 406, 295 424
+           C 308 442, 321 442, 334 424
+           C 347 406, 360 406, 373 424
+           C 386 442, 399 442, 412 424
+           L 412 254
+           C 412 146, 354 60, 256 60 Z"
+        fill="url(#body)" stroke="#9a8fd0" stroke-width="4" stroke-opacity="0.35"/>
+
+  <!-- hem shading -->
+  <path d="M100 344
+           L 100 424
+           C 113 406, 126 406, 139 424
+           C 152 442, 165 442, 178 424
+           C 191 406, 204 406, 217 424
+           C 230 442, 243 442, 256 424
+           C 269 406, 282 406, 295 424
+           C 308 442, 321 442, 334 424
+           C 347 406, 360 406, 373 424
+           C 386 442, 399 442, 412 424
+           L 412 344 Z"
+        fill="url(#hem)"/>
+
+  <!-- sheen highlight on the dome -->
+  <ellipse cx="196" cy="140" rx="52" ry="34" fill="#ffffff" opacity="0.55" transform="rotate(-24 196 140)"/>
+
+  <!-- eyes -->
+  <ellipse cx="205" cy="242" rx="24" ry="34" fill="#171129" transform="rotate(-5 205 242)"/>
+  <ellipse cx="307" cy="242" rx="24" ry="34" fill="#171129" transform="rotate(5 307 242)"/>
+  <!-- eye glints -->
+  <circle cx="199" cy="230" r="7" fill="#efeafd" opacity="0.9"/>
+  <circle cx="301" cy="230" r="7" fill="#efeafd" opacity="0.9"/>
+
+  <!-- small 'o' mouth -->
+  <ellipse cx="256" cy="308" rx="15" ry="20" fill="#171129" opacity="0.92"/>
+</svg>
