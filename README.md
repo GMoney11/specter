@@ -10,7 +10,7 @@ Specter is a Windows code and text editor built on the same editing engine as VS
 
 ## Download
 
-Get **`Specter Setup 1.2.0.exe`** from the [Releases page](https://github.com/GMoney11/specter/releases/latest) and run it.
+Get **`Specter.Setup.1.2.0.exe`** from the [Releases page](https://github.com/GMoney11/specter/releases/latest) and run it.
 
 > **Windows SmartScreen:** Specter isn't code-signed (certificates cost money and this is a free project), so Windows may say it "protected your PC". Click **More info → Run anyway**. If you'd rather not trust a prebuilt installer, [build it yourself](#build-from-source) from this source.
 
